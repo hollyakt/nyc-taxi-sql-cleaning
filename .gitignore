@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+data/*.duckdb
+data/*.duckdb.wal
+data/raw/
+!data/.gitkeep
